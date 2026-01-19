@@ -1,0 +1,28 @@
+{
+  "productDetails": [
+    {
+      "productName": "Earphone",
+      "category": "Electronics",
+      "price": "300",
+      "quantity": "0",
+      "status": "Out of Stock",
+      "id": 1
+    },
+    {
+      "productName": "Lays(red)",
+      "category": "Food and Beverages",
+      "price": "50",
+      "quantity": "5000",
+      "status": "In-Stock",
+      "id": 2
+    },
+    {
+      "productName": "Pepsi",
+      "category": "Food and Beverages",
+      "price": "45",
+      "quantity": "100",
+      "status": "In-Stock",
+      "id": 3
+    }
+  ]
+}
